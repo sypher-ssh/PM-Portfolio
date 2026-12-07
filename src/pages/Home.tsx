@@ -30,7 +30,7 @@ const tracks = {
     role: 'Product designer and product manager',
     intro: '',
     availability: 'Open to product designer and product manager roles',
-    statement: 'I’ve spent four years designing and building software people actually use. It always comes down to the same thing: listen to the people doing the work, cut what doesn’t matter, and ship something that holds up in real life.',
+    statement: 'I design and build software people actually use. It always comes down to the same thing: listen to the people doing the work, cut what doesn’t matter, and ship something that holds up in real life.',
     workIntro: 'Products I’ve taken from a blank page to people’s phones, and a brand that’s still in use.',
   },
   design: {
