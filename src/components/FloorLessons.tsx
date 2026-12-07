@@ -23,7 +23,7 @@ export function FloorLessons() {
   return (
     <section ref={ref} id="the-floor" className="floor on-night" aria-labelledby="floor-title">
       <div className="wrap">
-        <p className="t-label floor__k">The past year, on the night shift</p>
+        <p className="t-label floor__k">On the night shift</p>
         <h2 id="floor-title" className="t-display floor__title">What the production floor added</h2>
         <p className="t-lead floor__lead">Since 2025 I’ve also supervised automotive production, first at Stellantis and now at Peterson Spring, leading up to 79 people on a single line and coordinating 17 team leads. It didn’t replace the design and build work. It sharpened it.</p>
         <div className="lessons" role="table" aria-label="What the floor taught me, and where it shows up in product work">

@@ -17,15 +17,15 @@ function Intro() {
       <div className="wrap">
         <p className="t-label ab-hero__k">About</p>
         <div className="ab-hero__top">
-          <RevealLines as="h1" on="door" className="t-display ab-hero__title" stagger={0.08}>Designing and building since 2022</RevealLines>
+          <RevealLines as="h1" on="door" className="t-display ab-hero__title" stagger={0.08}>Designing, building and running products</RevealLines>
           <figure className="ab-hero__photo">
             <img src={portrait} alt="Arnold Ihechere in a graduation cap, holding roses" width={960} height={1200} />
           </figure>
         </div>
         <div className="ab-hero__grid">
-          <p className="t-lead ab-hero__lead">I’m {site.name}, a product designer and product manager in {site.location}. I’ve designed and built software for four years: enterprise software at Right Click IT Solutions, and now Aerrand, a delivery app live on the App Store and Google Play, where I lead design and product. I also created the brand identity JunkCycle still uses. Alongside that, I’ve supervised automotive production on the night shift for the past year.</p>
+          <p className="t-lead ab-hero__lead">I’m {site.name}, a product designer and product manager in {site.location}. I started out designing and building enterprise software at Right Click IT Solutions. Now I’m the product manager and product designer at Aerrand, a delivery app live on the App Store and Google Play. I also created the brand identity JunkCycle still uses. Alongside that, I’ve supervised automotive production on the night shift.</p>
           <dl className="ab-hero__facts">
-            <div><dt>Years designing and building software</dt><dd className="t-stencil">4</dd></div>
+            <div><dt>Connected Aerrand products I work on</dt><dd className="t-stencil">5</dd></div>
             <div><dt>Apps live on both stores</dt><dd className="t-stencil">2</dd></div>
             <div><dt>Deliveries in the Aerrand pilot</dt><dd className="t-stencil">100+</dd></div>
           </dl>
@@ -38,9 +38,9 @@ function Intro() {
 /* ─── Path: four stations, in order ──────────────────────────────────── */
 const path = [
   { t: 'Engineering, 2018 to 2026', h: 'Learning how things are built', d: 'A bachelor’s in electrical and computer engineering at Afe Babalola University in Ado Ekiti, Nigeria, gave me systems thinking, problem decomposition and a working knowledge of how software behaves at the implementation level. A master’s in the same field at the University of Windsor, Ontario followed.' },
-  { t: 'Design and build, 2022 to 2024', h: 'Designing and shipping software', d: 'At Right Click IT Solutions, a contractor to government and oil and gas organizations in Nigeria, I worked on the brand redesign for NNPC Ltd, Nigeria’s national oil company, and redesigned and built ERP software for NNPC and NUPRC, covering offshore work like rig management.' },
-  { t: 'Design and product, 2025 to now', h: 'Leading design and product', d: 'I lead design and product at Aerrand and took it from a student survey to two apps live on the App Store and Google Play. A 100+ delivery pilot shaped the 2.0 redesign, now live. I’m also the product manager on Brain Box, a study app for Ontario driving tests and CELPIP.' },
-  { t: 'Operations, 2025 to now', h: 'A year on the production floor', d: 'Alongside the product work, I’ve supervised automotive production at Stellantis and now Peterson Spring. It sharpened how I prioritize, align people and design for real conditions.' },
+  { t: 'Design and build, 2021 to 2024', h: 'Designing and shipping software', d: 'At Right Click IT Solutions, a contractor to government and oil and gas organizations in Nigeria, I started part-time, leading a small junior team that built the company’s own ERP. As a design engineer I was part of the team behind NNPC Ltd’s new logo and identity, and I designed and built ERP software for NNPC and NUPRC, covering offshore work like rig management.' },
+  { t: 'Design and product, 2025 to now', h: 'Product and design', d: 'I’m the product manager and product designer at Aerrand, and took it from a student survey to two apps live on the App Store and Google Play. A 100+ delivery pilot shaped the 2.0 redesign, now live. I’m also the product manager on Brain Box, a study app for Ontario driving tests and CELPIP.' },
+  { t: 'Operations, 2025 to now', h: 'On the production floor', d: 'Alongside the product work, I’ve supervised automotive production at Stellantis and now Peterson Spring. It sharpened how I prioritize, align people and design for real conditions.' },
 ]
 
 function Path() {
@@ -81,8 +81,8 @@ function Path() {
 const experience = [
   { org: 'Aerrand', role: 'Product manager and product designer', field: 'Local delivery, live on iOS and Android', when: '2025 to now', to: '/work/aerrand', img: aerrand.customer.home },
   { org: 'Brain Box', role: 'Product manager', field: 'Exam preparation, built and pre-launch', when: '2026 to now', to: '/work/brain-box', img: brainbox.home },
-  { org: 'JunkCycle', role: 'Brand and web designer, freelance', field: 'Brand identity, still in use, and the first website', when: '2025', to: '/work/junkcycle', img: junkcycle.mobile.hero },
-  { org: 'Right Click IT Solutions', role: 'Design engineer', field: 'NNPC brand redesign, and ERP software for NNPC and NUPRC', when: '2022 to 2024' },
+  { org: 'JunkCycle', role: 'Brand and web designer, contract', field: 'Brand identity, still in use, and the first website', when: 'Jan to Sep 2025', to: '/work/junkcycle', img: junkcycle.mobile.hero },
+  { org: 'Right Click IT Solutions', role: 'Junior design engineer, then design engineer', field: 'NNPC brand team, and ERP software for NNPC and NUPRC', when: '2021 to 2024' },
   { org: 'Peterson Spring', role: 'Production supervisor', field: 'Automotive spring components', when: '2026 to now' },
   { org: 'Stellantis', role: 'Production supervisor', field: 'Windsor Assembly Plant, 400+ vehicles a shift', when: '2025 to 2026' },
 ]
@@ -183,7 +183,7 @@ function Capabilities() {
 }
 
 export default function About() {
-  useTitle('About', 'Arnold Ihechere is a product designer and product manager who has designed and built software since 2022, leads design and product at Aerrand, and created the JunkCycle brand.')
+  useTitle('About', 'Arnold Ihechere is a product designer and product manager at Aerrand, a delivery app on iOS, Android and the web, who also created the JunkCycle brand.')
   return (
     <div className="about">
       <Intro />

@@ -42,9 +42,9 @@ const tracks = {
   },
   product: {
     role: 'Product manager',
-    intro: 'I lead product at Aerrand, a delivery app live on the App Store and Google Play, from discovery and the roadmap through the pilot and beta. I’ve designed and built software since 2022, and for the past year I’ve also led automotive production on the night shift.',
+    intro: 'I’m the product manager at Aerrand, a delivery app live on iOS, Android and the web. I ran a 100+ delivery pilot, tested two booking flows with real users, and plan every release. On the side, I’ve supervised automotive production on the night shift.',
     availability: 'Open to product manager roles',
-    statement: 'I’ve spent four years designing and building software people actually use, and the last one also leading production lines of up to 79 people. Both jobs come down to the same thing: listen to the people doing the work, cut what doesn’t matter, and ship something that holds up in real life.',
+    statement: 'I design, build and run software people actually use, and I’ve led production lines of up to 79 people. Both jobs come down to the same thing: listen to the people doing the work, cut what doesn’t matter, and ship something that holds up in real life.',
     workIntro: 'Two products I’ve taken from a blank page to people’s phones, and what I learned deciding what to build first.',
   },
 } satisfies Record<Track, { role: string; intro: string; availability: string; statement: string; workIntro: string }>
@@ -64,7 +64,7 @@ function Doors() {
         <Link to="/product" className="door-card">
           <span className="door-card__k">Hiring a</span>
           <span className="door-card__t t-display">Product manager</span>
-          <span className="door-card__d">Discovery, roadmaps, a 100+ delivery pilot, and leading teams.</span>
+          <span className="door-card__d">Discovery, roadmaps, a 100+ delivery pilot, and managing people.</span>
           <span className="btn__icon door-card__icon"><ArrowUpRight /></span>
         </Link>
       </div>
@@ -160,7 +160,7 @@ const panels: Panel[] = [
     summary: 'Same-day delivery for Windsor, Ontario, built around trust. Five connected surfaces for customers, Aerranders (drivers), businesses and operations.',
     facts: [
       { k: 'Status', v: 'Live on the App Store and Google Play in beta since August 2026. 2.0 redesign now live.' },
-      { k: 'My role', v: 'Product manager and product designer. I lead the product, design it and build it.' },
+      { k: 'My role', v: 'Product manager and product designer. I run the product, design it and build it.' },
       { k: 'Since', v: '2025' },
     ],
     cta: 'Read the Aerrand case study',
@@ -186,9 +186,9 @@ const panels: Panel[] = [
 ]
 
 const aerrandRole: Record<Track, string> = {
-  all: 'Product manager and product designer. I lead the product, design it and build it.',
-  design: 'Product designer. I design the apps, the dashboards and the design system, and write front-end code.',
-  product: 'Product manager. I lead the product from discovery and the roadmap through the pilot and beta, and I design it too.',
+  all: 'Product manager and product designer. I run the product, design it and build it.',
+  design: 'Product and UI/UX designer. I design the apps, the dashboards and the design system, and write front-end code.',
+  product: 'Product manager. I run the product from discovery and the roadmap through the pilot and beta, and I design it too.',
 }
 
 const brainboxRole: Record<Track, string> = {
@@ -287,7 +287,7 @@ function Work({ focus, track }: { focus: boolean; track: Track }) {
       <div className="wrap rc">
         {track !== 'product' && <Link to="/work/junkcycle" className="rc__card rc__card--jc" data-cursor="View case study" aria-labelledby="jc-title">
           <div className="rc__copy">
-            <p className="t-label rc__k">Freelance work</p>
+            <p className="t-label rc__k">Contract work</p>
             <h3 id="jc-title" className="t-display rc__title">JunkCycle</h3>
             <p className="rc__role">Brand and web designer <span>2025</span></p>
             <p className="rc__text">The brand identity for a reuse-first junk removal company: logo, logotype, typography and brand guidelines. The company still uses it today. I also designed and built the first website.</p>
@@ -304,8 +304,8 @@ function Work({ focus, track }: { focus: boolean; track: Track }) {
           <div className="rc__copy">
             <p className="t-label rc__k">Company experience</p>
             <h3 id="rc-title" className="t-display rc__title">Right Click IT Solutions</h3>
-            <p className="rc__role">Design engineer <span>2022 to 2024</span></p>
-            <p className="rc__text">An IT contractor to government and oil and gas organizations in Nigeria. I worked on the brand redesign for NNPC Ltd, Nigeria’s national oil company, including its new logo and identity. I also redesigned ERP software for NNPC and NUPRC, the upstream regulator, covering offshore work like rig management, and built it from Figma prototypes through front end, backend and APIs.</p>
+            <p className="rc__role">Junior design engineer, then design engineer <span>2021 to 2024</span></p>
+            <p className="rc__text">An IT contractor to government and oil and gas organizations in Nigeria. I started part-time, leading a small junior team that built Right Click’s own ERP. As a design engineer, I was part of the team behind NNPC Ltd’s new logo, brand guidelines and identity. I also redesigned ERP software for NNPC and NUPRC, the upstream regulator, covering offshore work like rig management, and built it from Figma prototypes through front end, backend and APIs.</p>
             <ul className="rc__tags" aria-label="What the work involved">
               <li>Brand identity</li><li>ERP software</li><li>Oil and gas</li><li>Design and build</li>
             </ul>
@@ -336,7 +336,7 @@ function Floor() {
       <div className="wrap floor__band">
         <div>
           <p className="t-label floor__k">Alongside the design work</p>
-          <h2 id="floor-title" className="t-display floor__title floor__title--band">A year leading a production line</h2>
+          <h2 id="floor-title" className="t-display floor__title floor__title--band">Leading a production line</h2>
           <p className="floor__note">Since 2025 I’ve also supervised automotive production on the night shift. It made me faster at prioritizing and better at designing for real conditions.</p>
           <Link to="/about" className="link-u floor__more">What the floor taught me</Link>
         </div>
@@ -429,7 +429,7 @@ function Process({ track }: { track: Track }) {
 const titles: Record<Track, [string | undefined, string | undefined]> = {
   all: [undefined, undefined],
   design: ['Product designer', 'Arnold Ihechere is a product designer in Windsor, Ontario, and the product designer at Aerrand, a same-day delivery app on the App Store and Google Play.'],
-  product: ['Product manager', 'Arnold Ihechere is a product manager in Windsor, Ontario, leading product at Aerrand, a same-day delivery app on the App Store and Google Play.'],
+  product: ['Product manager', 'Arnold Ihechere is a product manager in Windsor, Ontario, and the product manager at Aerrand, a same-day delivery app on the App Store and Google Play.'],
 }
 
 export default function Home({ focusWork = false, track = 'all' }: { focusWork?: boolean; track?: Track }) {
