@@ -527,7 +527,7 @@ function Versions() {
         </div>
         <div className="vs__stage">
           <div className="vs__pair">
-            <IPhone className="vs__phone" alt={v === '1.0' ? 'Aerrand 1.0 customer home with service tiles and a map' : 'Aerrand 2.0 customer home with a mode switch and vehicle choice'} src={aerrand.customer.home} statusBar={false} width="var(--vs-phone)" finish="black">
+            <IPhone className="vs__phone" alt={v === '1.0' ? 'Aerrand 1.0 customer home with service tiles and a map' : 'Aerrand 2.0 customer home with a mode switch, search and saved places'} src={aerrand.customer.home} statusBar={false} width="var(--vs-phone)" finish="black">
               <img className="vs__old" src={aerrand.v1.home} alt="" />
               <span className="vs__scan" />
             </IPhone>
