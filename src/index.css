@@ -466,7 +466,9 @@ button { font: inherit; color: inherit; }
 .panel__facts dt { font-weight: 600; font-size: 15px; }
 .panel__facts dd { margin: 0; font-size: 15px; }
 .panel__stage { position: relative; display: grid; place-items: center; perspective: 1500px; text-decoration: none; min-height: 60svh; }
-.panel__phones { --panel-phone: clamp(150px, min(16vw, 31svh), 280px); display: flex; align-items: flex-start; transform-style: preserve-3d; padding-bottom: 8%; }
+.panel__phones { --panel-phone: clamp(150px, min(16vw, 31svh), 280px); display: flex; align-items: flex-start; perspective: 1500px; padding-bottom: 8%; }
+/* Each phone gets its own perspective and they paint in order, so the front phone never cuts through the back one. */
+.panel__phone--1 { position: relative; z-index: 1; }
 .panel__phone--1 { margin-left: calc(var(--panel-phone) * -0.18); margin-top: calc(var(--panel-phone) * 0.32); }
 .btn--gold { background: var(--color-gold); color: var(--color-wine); }
 .btn--gold .btn__icon { background: var(--color-wine); color: var(--color-cream); }
