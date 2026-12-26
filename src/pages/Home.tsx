@@ -29,7 +29,7 @@ const tracks = {
   all: {
     role: 'Product designer and product manager',
     intro: '',
-    availability: 'Open to product designer and product manager roles',
+    availability: 'Open to design and PM roles',
     statement: 'I design and build software people actually use. It always comes down to the same thing: listen to the people doing the work, cut what doesn’t matter, and ship something that holds up in real life.',
     workIntro: 'Products I’ve taken from a blank page to people’s phones, and a brand that’s still in use.',
   },
