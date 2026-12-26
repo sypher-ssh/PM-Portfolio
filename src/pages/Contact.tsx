@@ -53,14 +53,8 @@ export default function Contact() {
     <section className="contact">
       <div className="wrap contact__grid">
         <div className="contact__intro">
-          <p className="t-label contact__k">Contact</p>
           <RevealLines as="h1" on="door" className="t-display contact__title">Tell me about the product</RevealLines>
-          <p className="t-lead contact__lead">Hiring for a product role, or have something that needs building? Send a note and I’ll reply.</p>
-          <ul className="contact__expect">
-            <li>A reply within a few days</li>
-            <li>An honest conversation, no sales pitch</li>
-            <li>Clear next steps if there’s a fit</li>
-          </ul>
+          <p className="t-lead contact__lead">Hiring for a product role, or have something that needs building? Send a note and I’ll reply within a few days.</p>
           <dl className="contact__meta">
             <div><dt>Based in</dt><dd>{site.location}</dd></div>
             <div><dt>Local time</dt><dd>{time}</dd></div>
@@ -73,7 +67,7 @@ export default function Contact() {
         <div className="contact__panel">
           {status === 'sent' ? (
             <div className="contact__done" role="status">
-              <p className="t-display contact__done-t">Message sent.</p>
+              <p className="t-display contact__done-t">Message sent</p>
               <p>Thanks for reaching out. I’ll be in touch within a few days.</p>
               <button type="button" className="btn btn--ink" onClick={() => setStatus('idle')}>Send another message<span className="btn__icon"><ArrowUpRight /></span></button>
             </div>

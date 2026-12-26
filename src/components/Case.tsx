@@ -80,7 +80,6 @@ const Lines = () => (
 export function Head({ k, title, children, id, className = '' }: { k?: string; title: ReactNode; children?: ReactNode; id?: string; className?: string }) {
   return (
     <header className={`case-head ${className}`}>
-      {k && <p className="t-label case-head__k">{k}</p>}
       <RevealLines as="h2" id={id} className="t-display case-head__title">{title}</RevealLines>
       {children && <div className="t-lead case-head__lead">{children}</div>}
     </header>
@@ -111,7 +110,7 @@ export function NextCase({ to, name, summary, theme, children }: { to: string; n
   }, [], ref)
   return (
     <section className="case-next-wrap" aria-label="Next case study">
-      <Link ref={ref} to={to} className={`case-next case-next--${theme}`} data-cursor="Open">
+      <Link ref={ref} to={to} className={`case-next case-next--${theme}`}>
         <div className="wrap case-next__inner">
           <div className="case-next__copy">
             <p className="t-label case-next__k">Next case study</p>

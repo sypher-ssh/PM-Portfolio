@@ -29,7 +29,6 @@ function Hero() {
     fan.fromTo(q('.bh__phone--l'), { rotate: -8, xPercent: 0 }, { rotate: -16, xPercent: -22, yPercent: 6, ease: 'none' }, 0)
       .fromTo(q('.bh__phone--r'), { rotate: 8, xPercent: 0 }, { rotate: 16, xPercent: 22, yPercent: 6, ease: 'none' }, 0)
       .fromTo(q('.bh__phone--c'), { yPercent: 0 }, { yPercent: -10, ease: 'none' }, 0)
-      .fromTo(q('.bh__glow'), { scale: 0.8, opacity: 0.6 }, { scale: 1.25, opacity: 1, ease: 'none' }, 0)
   }, [], ref)
   useDoorOpen(() => intro.current?.play())
 
@@ -57,7 +56,6 @@ function Hero() {
         </div>
       </div>
       <div className="bh__stage" aria-hidden="true">
-        <div className="bh__glow" />
         <IPhone className="bh__phone bh__phone--l" src={brainbox.learn} alt="" statusBar={false} width="var(--bh-phone)" finish="black" loading="eager" />
         <IPhone className="bh__phone bh__phone--c" src={brainbox.home} alt="" statusBar={false} width="var(--bh-phone)" finish="black" loading="eager" />
         <IPhone className="bh__phone bh__phone--r" src={brainbox.question} alt="" statusBar={false} width="var(--bh-phone)" finish="black" loading="eager" />

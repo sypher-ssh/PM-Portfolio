@@ -105,7 +105,6 @@ function Beta() {
     <section ref={ref} className="beta" data-chapter="beta" data-label="Beta so far" aria-labelledby="beta-title">
       <div className="wrap">
         <div className="beta__head">
-          <p className="t-label beta__k">Beta so far</p>
           <h2 id="beta-title" className="t-display beta__title">On the stores since August 2026</h2>
           <p className="beta__note">We’re in beta while we finish marketing for the public launch, so these are pilot and beta numbers, not growth numbers.</p>
         </div>
@@ -285,7 +284,7 @@ function Principles() {
     if (reducedMotion()) return
     const items = gsap.utils.toArray<HTMLElement>('.principle', ref.current!)
     items.forEach(el => {
-      gsap.fromTo(el.querySelector('.principle__t'), { xPercent: 12, opacity: 0.15 }, { xPercent: 0, opacity: 1, ease: 'none', scrollTrigger: { trigger: el, start: 'top 95%', end: 'top 55%', scrub: true } })
+      gsap.fromTo(el.querySelector('.principle__t'), { opacity: 0.4 }, { opacity: 1, ease: 'none', scrollTrigger: { trigger: el, start: 'top 95%', end: 'top 55%', scrub: true } })
     })
   }, [], ref)
   return (

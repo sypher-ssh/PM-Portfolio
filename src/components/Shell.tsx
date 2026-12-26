@@ -218,32 +218,6 @@ function Footer() {
   )
 }
 
-/* ─── Cursor label: follows the pointer over [data-cursor] areas ───── */
-function CursorLabel() {
-  const ref = useRef<HTMLDivElement>(null)
-  const [label, setLabel] = useState('')
-  useEffect(() => {
-    if (!finePointer()) return
-    const el = ref.current!
-    const xTo = gsap.quickTo(el, 'x', { duration: 0.45, ease: 'power3' })
-    const yTo = gsap.quickTo(el, 'y', { duration: 0.45, ease: 'power3' })
-    let current = ''
-    const move = (e: PointerEvent) => {
-      xTo(e.clientX); yTo(e.clientY)
-      const target = (e.target as HTMLElement)?.closest?.('[data-cursor]') as HTMLElement | null
-      const next = target?.dataset.cursor ?? ''
-      if (next !== current) {
-        current = next
-        if (next) setLabel(next)
-        gsap.to(el, { scale: next ? 1 : 0, duration: 0.35, ease: next ? 'back.out(1.6)' : 'power2.in' })
-      }
-    }
-    window.addEventListener('pointermove', move, { passive: true })
-    return () => window.removeEventListener('pointermove', move)
-  }, [])
-  return <div ref={ref} className="cursor-label" aria-hidden="true"><span>{label}</span></div>
-}
-
 /* ─── Shell ──────────────────────────────────────────────────────────── */
 export function Shell({ children }: { children: ReactNode }) {
   const [menu, setMenu] = useState(false)
@@ -263,11 +237,10 @@ export function Shell({ children }: { children: ReactNode }) {
       </a>
       <Header tone={tone} onMenu={openMenu} />
       <Menu open={menu} onClose={closeMenu} />
-      <div className="page-stack grain">
+      <div className="page-stack">
         <main id="main" tabIndex={-1} className="page" key={pageKey(pathname)}>{children}</main>
         <Footer />
       </div>
-      <CursorLabel />
       <Door />
     </ToneContext.Provider>
   )

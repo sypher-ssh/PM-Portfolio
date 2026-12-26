@@ -180,7 +180,7 @@ export function Conveyor({ items, label }: { items: ConveyorItem[]; label: strin
               <span className="carrier__tag-product">{it.product}</span>
               <span className="carrier__tag-screen">{it.screen}</span>
             </div>
-            <Link to={it.to} className="carrier__link" data-cursor="View case study" aria-label={`${it.product}: ${it.screen}. Open the case study`}>
+            <Link to={it.to} className="carrier__link" aria-label={`${it.product}: ${it.screen}. Open the case study`}>
               <span className="carrier__clamp" aria-hidden="true" />
               <IPhone src={it.src} alt={it.alt} finish={it.finish} width="var(--phone-w)" loading={i < 4 ? 'eager' : 'lazy'} />
             </Link>

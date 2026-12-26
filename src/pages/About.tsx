@@ -15,7 +15,6 @@ function Intro() {
   return (
     <section className="ab-hero">
       <div className="wrap">
-        <p className="t-label ab-hero__k">About</p>
         <div className="ab-hero__top">
           <RevealLines as="h1" on="door" className="t-display ab-hero__title" stagger={0.08}>Designing, building and running products</RevealLines>
           <figure className="ab-hero__photo">
@@ -50,7 +49,7 @@ function Path() {
     if (reducedMotion()) return
     gsap.fromTo(root.querySelector('.path__line span'), { scaleY: 0 }, { scaleY: 1, ease: 'none', scrollTrigger: { trigger: root.querySelector('.path__list'), start: 'top 60%', end: 'bottom 60%', scrub: true } })
     gsap.utils.toArray<HTMLElement>('.path__stop', root).forEach(s => {
-      gsap.fromTo(s, { opacity: 0.25 }, { opacity: 1, ease: 'none', scrollTrigger: { trigger: s, start: 'top 75%', end: 'top 50%', scrub: true } })
+      gsap.fromTo(s, { opacity: 0.55 }, { opacity: 1, ease: 'none', scrollTrigger: { trigger: s, start: 'top 75%', end: 'top 50%', scrub: true } })
     })
   }, [], ref)
   return (
@@ -106,7 +105,7 @@ function Experience() {
             )
             return (
               <li key={x.org} className="xp">
-                {x.to ? <Link to={x.to} className="xp__row xp__row--link" data-cursor="Case study">{body}</Link> : <div className="xp__row">{body}</div>}
+                {x.to ? <Link to={x.to} className="xp__row xp__row--link">{body}</Link> : <div className="xp__row">{body}</div>}
               </li>
             )
           })}

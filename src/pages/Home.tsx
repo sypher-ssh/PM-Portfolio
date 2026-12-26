@@ -54,20 +54,22 @@ function Doors() {
   return (
     <div className="doors" data-hero-fade>
       <p className="t-label doors__k">What are you hiring for?</p>
-      <div className="doors__row">
-        <Link to="/design" className="door-card">
-          <span className="door-card__k">Hiring a</span>
-          <span className="door-card__t t-display">Product designer</span>
-          <span className="door-card__d">Apps, dashboards, a brand identity, and how I design.</span>
-          <span className="btn__icon door-card__icon"><ArrowUpRight /></span>
-        </Link>
-        <Link to="/product" className="door-card">
-          <span className="door-card__k">Hiring a</span>
-          <span className="door-card__t t-display">Product manager</span>
-          <span className="door-card__d">Discovery, roadmaps, a 100+ delivery pilot, and managing people.</span>
-          <span className="btn__icon door-card__icon"><ArrowUpRight /></span>
-        </Link>
-      </div>
+      <ul className="doors__list" role="list">
+        <li>
+          <Link to="/design" className="door-row">
+            <span className="door-row__t t-display">Product designer</span>
+            <span className="door-row__d">Apps, dashboards, a brand identity and how I design</span>
+            <span className="door-row__arrow" aria-hidden="true"><ArrowUpRight /></span>
+          </Link>
+        </li>
+        <li>
+          <Link to="/product" className="door-row">
+            <span className="door-row__t t-display">Product manager</span>
+            <span className="door-row__d">Discovery, roadmaps, a 100+ delivery pilot and managing people</span>
+            <span className="door-row__arrow" aria-hidden="true"><ArrowUpRight /></span>
+          </Link>
+        </li>
+      </ul>
     </div>
   )
 }
@@ -89,9 +91,6 @@ function Hero({ track }: { track: Track }) {
       .from(root.querySelector('.conveyor'), { yPercent: 18, opacity: 0, duration: 1.4, ease: 'expo.out' }, 0.25)
     intro.current = tl
 
-    // Leaving the hero: the two names drift apart.
-    gsap.to(first, { xPercent: -8, ease: 'none', scrollTrigger: { trigger: root, start: 'top top', end: 'bottom top', scrub: true } })
-    gsap.to(last, { xPercent: 6, ease: 'none', scrollTrigger: { trigger: root, start: 'top top', end: 'bottom top', scrub: true } })
     return () => split.revert()
   }, [], ref)
 
@@ -174,7 +173,7 @@ const panels: Panel[] = [
     summary: 'One app for the Ontario G1, the G2 road test and CELPIP. Practise in the real format, get feedback, then fix the weak spot.',
     facts: [
       { k: 'Status', v: 'All three modules built. Pre-launch.' },
-      { k: 'My role', v: 'Product designer.' },
+      { k: 'My role', v: 'Product designer' },
       { k: 'Since', v: '2026' },
     ],
     cta: 'Read the Brain Box case study',
@@ -193,7 +192,7 @@ const aerrandRole: Record<Track, string> = {
 
 const brainboxRole: Record<Track, string> = {
   all: 'Product manager. I own the product and direct the build.',
-  design: 'Product designer.',
+  design: 'Product designer',
   product: 'Product manager. I own the product and direct the build.',
 }
 
@@ -224,7 +223,7 @@ function ProjectPanel({ p, index, total }: { p: Panel; index: number; total: num
               {p.cta} <span className="btn__icon"><ArrowUpRight /></span>
             </Link>
           </div>
-          <Link to={p.to} className="panel__stage" data-cursor="View case study" aria-label={p.cta} tabIndex={-1}>
+          <Link to={p.to} className="panel__stage" aria-label={p.cta} tabIndex={-1}>
             <div className="panel__phones">
               {p.phones.map((ph, i) => (
                 <IPhone key={i} src={ph.src} alt={ph.alt} finish={ph.finish} depth width="var(--panel-phone)" className={`panel__phone panel__phone--${i}`} />
@@ -285,7 +284,7 @@ function Work({ focus, track }: { focus: boolean; track: Track }) {
         {list.map((p, i) => <ProjectPanel key={p.id} p={p} index={i} total={list.length} />)}
       </div>
       <div className="wrap rc">
-        {track !== 'product' && <Link to="/work/junkcycle" className="rc__card rc__card--jc" data-cursor="View case study" aria-labelledby="jc-title">
+        {track !== 'product' && <Link to="/work/junkcycle" className="rc__card rc__card--jc" aria-labelledby="jc-title">
           <div className="rc__copy">
             <p className="t-label rc__k">Contract work</p>
             <h3 id="jc-title" className="t-display rc__title">JunkCycle</h3>

@@ -56,19 +56,12 @@ export function RevealLines({ as = 'p', children, className = '', style, on = 's
 }
 
 /** A paragraph whose words light up one by one as you scroll through it. */
+/** A statement paragraph. It used to fade in word by word on scroll; now it simply reads. */
 export function ScrubWords({ children, className = '' }: { children: string; className?: string }) {
-  const ref = useRef<HTMLParagraphElement>(null)
-  useGsap(() => {
-    const el = ref.current
-    if (!el || reducedMotion()) return
-    const split = SplitText.create(el, { type: 'words', wordsClass: 'scrub-word' })
-    gsap.fromTo(split.words, { opacity: 0.16 }, {
-      opacity: 1, ease: 'none', stagger: 0.1,
-      scrollTrigger: { trigger: el, start: 'top 78%', end: 'bottom 42%', scrub: 0.6 },
-    })
-    return () => split.revert()
-  }, [], ref)
-  return <p ref={ref} className={className}>{children}</p>
+  // The first sentence carries the point in full ink; the rest steps back to the secondary text color.
+  const cut = children.search(/[.:]\s/)
+  if (cut < 0) return <p className={className}>{children}</p>
+  return <p className={className}>{children.slice(0, cut + 1)}<span className="statement-rest">{children.slice(cut + 1)}</span></p>
 }
 
 /** Counts up to `value` the first time it scrolls into view. */

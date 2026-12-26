@@ -175,7 +175,6 @@ export function Ecosystem() {
       <div className="eco__stage">
         <div className="wrap eco__grid">
           <div className="eco__copy">
-            <p className="t-label eco__k">The system</p>
             <h2 id="eco-title" className="t-display eco__title">One aerrand, five surfaces</h2>
             <p className="eco__intro">Aerrand isn’t one app. It’s five surfaces for three audiences on one shared delivery platform. Follow a single Aerrand Guard delivery through it.</p>
             <p className="eco__count" aria-hidden="true"><span className="t-stencil eco__count-n">1</span><span className="t-stencil eco__count-of">/5</span></p>
@@ -205,8 +204,6 @@ export function Ecosystem() {
                 </pattern>
               </defs>
               <rect x="0" y="0" width="1000" height="640" fill="url(#eco-dots)" />
-              <circle cx="500" cy="320" r="150" className="eco-ring" />
-              <circle cx="500" cy="320" r="230" className="eco-ring eco-ring--2" />
 
               {(Object.keys(PATHS) as Node[]).map(n => (
                 <g key={n} className={`eco-wire eco-wire--${n}`}>
